@@ -3,9 +3,9 @@
 # ==============================================================================
 
 # 1. Instalação dos pacotes necessários (execute apenas se não tiver instalado)
-# install.packages(c("sf", "DBI", "RPostgres"))
+ install.packages(c("sf", "DBI", "RPostgres"))
 
-# install.packages('rpostgis')
+install.packages('rpostgis')
 
 # 2. Carregar as bibliotecas obrigatórias
 library(DBI)
